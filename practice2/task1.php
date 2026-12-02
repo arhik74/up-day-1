@@ -1,5 +1,5 @@
 <?php
-$login = "petrov";
+$login = "shumov";
 
 $part1 = mb_strtoupper(mb_substr($login, 0, 3));
 $number = rand(100, 999);
